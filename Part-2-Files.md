@@ -6,5 +6,5 @@ this is where everyone can check to see which part each is working on
 **JKerb** - add Files  
 **Scrizz** - remove Files  
 **JSHaven** -  
-**JSilvey** -  
+**JSilvey** - reading Files 
 **ChrisEngineering** -  
