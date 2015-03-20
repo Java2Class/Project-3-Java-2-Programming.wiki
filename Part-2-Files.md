@@ -6,7 +6,7 @@ this is where everyone can check to see which part each is working on
 **JKerb** - add Files  
 **Scrizz** - remove Files  
 **JSHaven** -  
-**JSilvey** - read Files
+**JSilvey** - manipulating the index.txt file, update index button
 
 **ChrisEngineering** - 
  
